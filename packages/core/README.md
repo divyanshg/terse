@@ -12,6 +12,6 @@ try {
 }
 ```
 
-Docs, spec and getting started: https://terse-ui.dev · Source: https://github.com/divyansh-avyukt/terse
+Docs, spec and getting started: https://terse-ui.dev · Source: https://github.com/divyanshg/terse
 
 MIT © AVYUKT TECH LABS

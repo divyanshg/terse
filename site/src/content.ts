@@ -1,5 +1,5 @@
 // Copy that isn't measured: install snippets, the agent prompt and CLAUDE.md excerpt.
-export const GITHUB = 'https://github.com/divyansh-avyukt/terse'
+export const GITHUB = 'https://github.com/divyanshg/terse'
 
 export const INSTALL = `# New app, everything wired up:
 npm create terse-app@latest my-app
